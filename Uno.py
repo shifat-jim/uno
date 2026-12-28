@@ -11,7 +11,7 @@ root.wm_attributes('-transparentcolor', "orange")
 root.configure(bg=col)
 root.title("Uno")
 
-folder = "Uno_cards"
+folder = "."
 
 images = {
     "Red": ImageTk.PhotoImage(Image.open(f"{folder}/Red.png").convert("RGBA").rotate(45)),
